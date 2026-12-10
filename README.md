@@ -8,7 +8,7 @@ Community Turkish (`tr`) localization mod for **[VPet-Simulator](https://github.
 
 ## Screenshots / Ekran Görüntüleri
 
-<p align="center"><img src="Image/1.png" width="48.1%" /><img src="Image/4.png" width="49.9%" /><br /><img src="Image/3.png" width="41.9%" /><img src="Image/2.jpg" width="56.1%" /></p>
+<p align="center"><img src="Image/1.png" width="47.6%" / ><img src="Image/4.png" width="49.4%" /><br /><img src="Image/3.png" width="41.5%" / ><img src="Image/2.jpg" width="55.5%" /></p>
 
 ---
 
