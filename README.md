@@ -4,6 +4,13 @@ Community Turkish (`tr`) localization mod for **[VPet-Simulator](https://github.
 
 **[VPet-Simulator](https://github.com/LorisYounger/VPet)** için topluluk tarafından hazırlanan Türkçe (`tr`) yerelleştirme modu.
 
+## Screenshots / Ekran Görüntüleri
+
+| | |
+| :---: | :---: |
+| ![Screenshot 1](1.png) | ![Screenshot 2](2.jpg) |
+| ![Screenshot 3](3.png) | ![Screenshot 4](4.png) |
+
 ---
 
 ## English
@@ -13,7 +20,7 @@ Community Turkish (`tr`) localization mod for **[VPet-Simulator](https://github.
 - Verified delimiters, placeholders, and formatting tags, followed by in-game UI testing.
 
 ### Installation
-1. **Steam Workshop (Recommended):** [STEAM_WORKSHOP_LINKI_VARSA_BURAYA]
+1. **Steam Workshop (Recommended):** [VPet-Simulator Turkish Translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3853661310)
 2. **Manual Installation:**
    - Download this repository and copy it into your VPet `mod/VPet_Turkish/` directory.
    - Open the in-game **Mods** menu, enable the Turkish localization mod, and restart VPet.
@@ -33,7 +40,7 @@ Licensed under the [Apache License 2.0](LICENSE).
 - Ayraçlar (delimiter), yer tutucular (placeholder) ve biçimlendirme etiketleri kontrol edilmiş, oyun içi arayüz testleri yapılmıştır.
 
 ### Kurulum
-1. **Steam Workshop (Önerilen):** [STEAM_WORKSHOP_LINKI_VARSA_BURAYA]
+1. **Steam Workshop (Önerilen):** [VPet-Simulator Türkçe Çeviri](https://steamcommunity.com/sharedfiles/filedetails/?id=3853661310)
 2. **Manuel Kurulum:**
    - Bu depoyu indirip `mod/VPet_Turkish/` klasörüne kopyalayın.
    - Oyun içi **Modlar** menüsünden modu aktif edin ve VPet'i yeniden başlatın.
