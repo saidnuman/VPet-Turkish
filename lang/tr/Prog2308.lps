@@ -1,0 +1,35 @@
+创意工坊物品无法进行上传,请移动到mod文件夹后重试#Atölye öğeleri doğrudan yüklenemez, lütfen `mod` klasörüne taşıyıp tekrar dene.:|
+由于修改游戏数据导致数据溢出,存档可能会出错\n开发者提醒您请不要使用过于超模的MOD#Oyun verisi değişikliği nedeniyle taşma oluştu, kayıt hatalı olabilir\nGeliştirici aşırı dengesiz MOD'ları kullanmamanı öneriyor.:|
+玩耍#Oyna:|
+研究#Araştır:|
+玩游戏#Oyun Oyna:|
+保存游戏#Oyunu Kaydet:|
+手动保存桌宠存档,就算不手动保存,桌宠也会在退出的时候自动保存#VPet kaydını elle kaydet. Elle kaydetmesen bile çıkarken otomatik kaydedilir.:|
+保存成功#Başarıyla kaydedildi:|
+模组 {0} 插件损坏\n虚拟桌宠模拟器未能成功加载该插件\n请联系MOD作者修复该问题#{0} MOD eklentisi bozuk\nVPet-Simulator bu eklentiyi yükleyemedi\nSorunu düzeltmesi için lütfen MOD yazarıyla iletişime geç.:|
+缓存被其他软件删除,游戏无法继续运行\n请重启游戏重新生成缓存#Önbellek başka bir yazılımca silindi, oyun devam edemiyor\nÖnbelleği yeniden oluşturmak için oyunu yeniden başlat.:|
+游戏内存不足,请修改设置中渲染分辨率以便降低内存使用#Oyun belleği yetersiz; bellek kullanımını azaltmak için ayarlardan işleme çözünürlüğünü düşür.:|
+没有可以说的话#Söylenecek bir şey yok:|
+下次刷新剩余时间: {0:f1}分钟#Sonraki yenilemeye kalan süre: {0:f1} dk:|
+使用桌宠选项式\r聊天功能#Seçenekli VPet\rsohbetini kullan:|
+支持MOD与创意工坊添加聊天内容#MOD ve Atölye ile sohbet içeriği eklemeyi destekler:|
+按经验值#EXP:|
+删错误#Hata Düzelt:|
+余额不足100，无法开启自动购买#Bakiye 100'den az, otomatik satın alma açılamıyor:|
+让宠物自己买东西吃#Kendi kendine yiyecek alsın:|
+当宠物口渴或者饥饿的时候会自己买东西吃\r请注意,宠物可能会乱花钱和吃错误的东西\r额外加收20%外卖运送费用#Evcil hayvan acıktığında veya susadığında kendi kendine yiyecek alır\rDikkat: rastgele para harcayabilir ve yanlış şeyler yiyebilir\rEk %20 kurye ücreti alınır:|
+清屏#Ekranı Temizle:|
+游戏操作#Oyun İşlemleri:|
+自动超模MOD优化#Oto Dengesiz MOD İyileştirme:|
+对于超模内容,游戏会自动计算合理价格\r如果未使用任何超模数据,数据菜单栏将会显示图标方便您进行炫耀数据#Dengesiz içerikler için oyun otomatik dengeli fiyat hesaplar\rHiç dengesiz veri kullanılmadıysa veri menüsünde övünebileceğin bir simge görünür.:|
+自动计算合理价格#Dengeli fiyatı otomatik hesapla:|
+该选项重启后生效#Bu seçenek yeniden başlatınca geçerli olur:|
+当前食物/物品属性超模,是否继续使用?\n使用超模食物可能会导致游戏发生不可预料的错误\n使用超模食物不影响大部分成就解锁\n本物品推荐价格为{0:f0}#Bu yiyecek/eşya aşırı dengesiz özelliklere sahip, yine de kullanılsın mı?\nDengesiz eşyalar oyunda beklenmedik hatalara yol açabilir\nÇoğu başarım kilidini etkilemez\nBu eşya için önerilen fiyat: {0:f0}:|
+超模食物/物品使用提醒#Dengesiz Yiyecek/Eşya Uyarısı:|
+当前工作数据属性超模,是否继续工作?\n超模工作可能会导致游戏发生不可预料的错误\n超模工作不影响大部分成就解锁\n可以在设置中开启自动计算自动为工作设置合理数值#Bu çalışma verisi aşırı dengesiz, yine de devam edilsin mi?\nDengesiz işler oyunda beklenmedik hatalara yol açabilir\nÇoğu başarım kilidini etkilemez\nAyarlardan otomatik hesaplamayı açarak dengeli değerler atanmasını sağlayabilirsin:|
+超模工作提醒#Dengesiz İş Uyarısı:|
+是没有修改过存档/使用超模MOD的玩家专属标志#Kaydını değiştirmeyen ve dengesiz MOD kullanmayan oyunculara özel rozettir:|
+重新开始#Yeni Oyun Başlat:|
+重新开始新游戏,重置统计等信息\r对于想要获得脱离超模从而获得成就非常有帮助#Yeni oyun başlatır, istatistikleri ve verileri sıfırlar\rDengesiz veriden kurtulup başarım kazanmak isteyenler için çok faydalıdır.:|
+是否重置游戏数据重新开始?#Oyun verileri sıfırlanıp yeniden başlansın mı?:|
+重置成功#Başarıyla sıfırlandı:|

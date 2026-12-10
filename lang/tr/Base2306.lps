@@ -1,0 +1,455 @@
+尝试加载游戏MOD#Oyun MOD'ları yükleniyor:|
+你知道吗? 鼠标右键可以打开菜单栏#Biliyor muydun? Sağ tıklayarak menü çubuğunu açabilirsin:|
+如果你觉得目前功能太少,那就多挂会机. 宠物会自己动的#Şu an özellikler az geliyorsa biraz AFK bırak; evcil hayvan kendi kendine hareket eder:|
+你知道吗? 你可以在设置里面修改游戏的缩放比例#Biliyor muydun? Ayarlardan oyunun yakınlaştırma oranını değiştirebilirsin:|
+想要宠物不乱动? 设置里可以设置智能移动或者关闭移动#Evcil hayvanın yerinde durmasını mı istiyorsun? Ayarlardan Akıllı Hareket'i açabilir veya hareketi kapatabilirsin:|
+有建议/游玩反馈? 来 菜单-系统-反馈中心 反馈吧#Önerin veya geri bildirimin mi var? Menü - Sistem - Geri Bildirim kısmından bize yaz:|
+你现在乱点说话是说话系统的一部分,不过还没做,在做了在做了ing#Rastgele tıklayınca konuşması konuşma sisteminin parçası ama henüz bitmedi, yapım aşamasında:|
+你添加了虚拟主播模拟器和虚拟桌宠模拟器到愿望单了吗? 快去加吧#VUP-Simulator ve VPet-Simulator'ı istek listene ekledin mi? Hadi ekle:|
+这游戏开发这么慢,都怪画师太咕了#Bu oyunun bu kadar yavaş gelişmesinin tüm suçu çizerin ertelemesi:|
+长按脑袋拖动桌宠到你喜欢的任意位置#Kafasından basılı tutup evcil hayvanı istediğin yere sürükle:|
+欢迎加入 虚拟主播模拟器群 430081239#Bu açık kaynak proje şurada yer alır: https://github.com/LorisYounger/VPet:|
+关注 {0} 谢谢喵#{0} kanalına abone ol, teşekkürler miyav:|
+尝试加载动画和生成缓存#Animasyonlar yükleniyor ve önbellek oluşturuluyor:|
+正在加载CGPT#CGPT yükleniyor:|
+设置#Ayarlar:|
+图形#Grafik:|
+快速切换#Hızlı Geçiş:|
+置于顶层#Her Zaman Üstte:|
+将桌宠置于顶层#Etkin:|
+鼠标将会穿过桌宠到下方内容,不打扰操作\r该选项#Fare tıklamaları evcil hayvandan geçerek alttaki pencereye ulaşır, çalışmanı bölmez:|
+鼠标穿透#Tıklama Geçişi:|
+添加快速切换小标,切换顶层或穿透#Aç/Kapat:|
+添加小标,快速切换顶层或穿透#Üstte tut ve tıklama geçişi simgesi ekle:|
+更高缩放#Ölçeği Artır:|
+支持更大缩放倍率#Daha büyük ölçekleri destekle:|
+解锁缩放限制#Yakınlaştırma sınırını kaldır:|
+缩放等级#Ölçek Düzeyi:|
+主题#Tema:|
+字体#Yazı Tipi:|
+启动位置#Başlangıç Konumu:|
+退出位置#Çıkış Kon.:|
+游戏退出位置为下次桌宠启动出现的位置#Çıkış konumunu sonraki başlangıç konumu yap:|
+X轴#X Ekseni:|
+Y轴#Y Ekseni:|
+当前位置#Mevcut:|
+消息框#Mesaj Kutusu:|
+将消息框置于外部#Mesaj Kutusunu Dışarı Al:|
+开机启动#Oto Başlat:|
+该游戏随着开机启动该程序\r如需卸载游戏\r请关闭该选项#Oyun açılışta otomatik başlar\rKaldırmadan önce bu seçeneği kapatın:|
+从Steam启动#Steam'den Başlat:|
+从Steam启动该游戏, 统计时长不能停#Oyunu Steam'den başlatır, oynama süresi sayılır:|
+宠物动画#VPet Animasyonu:|
+动画描述动画描述动画描述动画描述动画描述#Animasyon açıklaması Animasyon açıklaması Animasyon açıklaması Animasyon açıklaması Animasyon açıklaması:|
+加载的宠物动画,重启后生效#Yüklenen animasyon yeniden başlatınca geçerli olur:|
+重启软件以应用更改#Değişiklikler için oyunu yeniden başlat:|
+系统#Sistem:|
+自动保存频率#Oto Kayıt Sıklığı:|
+在指定时间后自动保存游戏数据#Belirli aralıklarla oyun verisini otomatik kaydet:|
+关闭自动保存#Oto kaydı kapat:|
+每5分钟一次#Her 5 dakikada:|
+每10分钟一次#Her 10 dakikada:|
+每20分钟一次#Her 20 dakikada:|
+每半小时一次#Yarım saatte bir:|
+每小时一次#Saatte bir:|
+从备份中还原#Yedekten Geri Yükle:|
+虚拟桌宠模拟器在每次保存的时候都会备份上次储存的存档, 当原始存档丢失,受损或误操作时, 就可以还原他们#VPet-Simulator her kayıtta önceki kaydı yedekler. Asıl kayıt kaybolur, bozulur veya yanlış işlem yapılırsa buradan geri yükleyebilirsin:|
+备份数量#Yedek Sayısı:|
+加载存档#Kayıt Yükle:|
+加载#Yükle:|
+加载上次保存的存档#Son Kaydı Yükle:|
+聊天设置#Sohbet Ayarları:|
+使用ChatGPT进行聊天等相关设置#ChatGPT ile sohbet ve ilgili ayarlar:|
+使用模式#Kullanım Modu:|
+相关功能#İlgili Özellikler:|
+使用从ChatGPT\r申请的的API#ChatGPT'den alınan\rAPI'yi kullan:|
+需要去OpenAI官网申请#OpenAI resmi sitesinden başvuru gerekir:|
+使用桌宠开发者\r提供的免费API#VPet geliştiricisinin\rücretsiz API'sini kullan:|
+需遵循相关协议法律法规并有聊天字数限制#İlgili sözleşme ve yasalara tabidir, sohbet kelime sınırı bulunur:|
+初始化桌宠聊天程序#VPet sohbet programını başlat:|
+互动#Etkileşim:|
+互动设置#Etkileşim Ayarları:|
+游戏互动相关设置#Oyun etkileşimiyle ilgili ayarlar:|
+启用后桌宠会有状态变化,需要按时投喂等#Durum değişir, düzenli besleme gerekir:|
+启用数据计算,桌宠会有状态变化,需要按时投喂等.\r如果嫌麻烦可以关掉#Veri hesaplamayı aç: Evcil hayvanın durumu değişir, zamanında beslemek gerekir.\rZahmetli gelirse kapatabilirsin:|
+当玩家在指定时间未对桌宠进行交互的时候,智能禁用移动功能\r将在下次交互时解除#Belirli süre etkileşim olmazsa hareket özelliği otomatik kapanır\rSonraki etkileşimde yeniden açılır:|
+当关闭数据计算时\r桌宠显示的状态#Veri hesaplama kapalıyken\rgösterilecek durum:|
+启用桌宠移动#Etkin:|
+启用移动互动,桌宠会在屏幕上乱动,移动互动概率为普通互动的一半.\r如果嫌麻烦可以关掉#Hareket etkileşimini aç: Evcil hayvan ekranda dolaşır, olasılığı normal etkileşimin yarısıdır.\rRahatsız ederse kapatabilirsin:|
+智能移动#Akıllı Hareket:|
+智能移动判断时间间隔#Akıllı Hareket Süresi:|
+30 秒#30 saniye:|
+1 分钟#1 dakika:|
+2 分钟#2 dakika:|
+5 分钟#5 dakika:|
+10 分钟#10 dakika:|
+20 分钟#20 dakika:|
+30 分钟#30 dakika:|
+40 分钟#40 dakika:|
+50 分钟#50 dakika:|
+60 分钟#60 dakika:|
+数据计算#Veri Hesaplama:|
+显示状态#Görünen Durum:|
+桌宠移动#VPet Hareketi:|
+计算间隔#Hesaplama Aralığı:|
+数据计算和互动计算时间间隔,间隔越短需要互动的频率可能会增加.\r间隔越大越不容易打扰到当前工作#Veri ve etkileşim hesaplama aralığı. Kısa aralık daha sık\retkileşim, uzun aralık daha az bölünme demektir:|
+互动周期#Etkileşim Döngüsü:|
+每分钟计算#Dakikada hesaplanan veri: :|
+次数值变化# kez/dk:|
+大约#Yaklaşık etkileşim aralığı: :|
+分钟左右主动进行一次互动(走路发呆爬墙等)# dk'da bir:|
+互动周期决定在交互结束后大约经历多少计算间隔后再次进行自主行动#Etkileşim sonrası kendi kendine hareket etmeden önce kaç döngü geçeceğini belirler:|
+操作设置#Kontrol Ayarları:|
+游戏操作相关设置#Oyun kontrolleriyle ilgili ayarlar:|
+长按间隔#Uzun Basma Süresi:|
+桌宠名字#Evcil Hayvan Adı:|
+数据计算和互动计算时间间隔,间隔越短需要互动的频率可能会增加\r间隔越大越不容易打扰到当前工作#Veri ve etkileşim hesaplama aralığı\rAralık kısaldıkça etkileşim sıklığı\rartar. Aralık uzadıkça mevcut\rişini bölme olasılığı azalır:|
+{0:F2} 秒#{0:F2} sn:|
+自定#Özel:|
+自定义链接#Özel Bağlantılar:|
+在自定栏添加快捷方式/网页/快捷键, 可以便携启动想要的功能#İstediğin işlevleri hızlı açmak için özel çubuğa kısayol/web sitesi/tuş ekle:|
+键盘快捷键编写方法请参考#Klavye kısayolu yazımı için bkz.::|
+键盘快捷键 通用注解#Klavye Kısayolu Genel Notları:|
+右键进行排序/删除等操作#Sıralamak/silmek için sağ tıkla:|
+添加新链接#Yeni Bağlantı Ekle:|
+保存设置#Ayarları Kaydet:|
+诊断#Tanılama:|
+诊断与反馈#Tanılama ve Geri Bildirim:|
+选择要发送给 LBGame 的诊断数据,诊断数据用于保护和及时更新 虚拟桌宠模拟器, 解决问题并改进产品.#VPet-Simulator'ı güncellemek, sorunları çözmek ve geliştirmek için LBGame'e gönderilecek tanılama verisini seç.:|
+无论选择哪个选项,游戏都可以安全正常地运行.#Hangi seçeneği seçersen seç oyun güvenli ve normal çalışır.:|
+获取有关这些设置的更多信息#Bu ayarlar hakkında daha fazla bilgi al:|
+发送诊断数据: 发送游戏存档, 包括饱腹,状态等各种游戏内\r数据. 可能会包括该游戏内存和CPU使用情况#Tanılama verisi gönder: Tokluk, durum vb. oyun içi verileri içeren kaydı\rgönderir. Oyunun bellek ve CPU kullanımını da içerebilir:|
+不发送诊断数据: 适用于启用修改器,修改过游戏数据等不\r符合分析数据条件. 或不希望提供游戏数据的玩家#Tanılama verisi gönderme: Hile kullanan, oyun verisini değiştiren\rveya veri paylaşmak istemeyen oyuncular içindir.:|
+反馈频率#Geri Bildirim Sıklığı:|
+VOS 应寻求我反馈按以下频率#VOS geri bildirimimi şu sıklıkta istesin::|
+每 两百 周期一次#Her 200 Döngüde:|
+每 五百 周期一次#Her 500 Döngüde:|
+每 一千 周期一次#Her 1000 Döngüde:|
+每 两千 周期一次#Her 2000 Döngüde:|
+每 五千 周期一次#Her 5000 Döngüde:|
+每 一万 周期一次#Her 10000 Döngüde:|
+每 两万 周期一次#Her 20000 Döngüde:|
+MOD管理#MOD Yönetimi:|
+模组作者: #MOD Yazarı: :|
+模组版本: #MOD Sürümü: :|
+游戏版本: #Oyun Sürümü: :|
+MOD介绍#MOD Açıklaması:|
+内容#İçerik:|
+所在文件夹#Klasör Konumu:|
+启用该模组#Etkin:|
+停用该模组#Devre Dışı:|
+更新至Steam#Steam'de Güncelle:|
+创意工坊页面#Atölye Sayfası:|
+MOD设置#MOD Ayarı:|
+启用代码插件#Kod eklentisini aç:|
+启用该模组的代码内容,不能保证系统安全性#Bu MOD'un kod içeriğini açmak sistem güvenliğini garanti etmez:|
+关于#Hakkında:|
+游戏策划#Oyun Tasarımı:|
+UI&程序#UI & Programlama:|
+动画绘制#Animasyon Çizimi:|
+开源项目#Açık Kaynak Proje:|
+项目页面#Proje Sayfası:|
+相关链接#İlgili Bağlantılar:|
+虚拟主播模拟器#VUP-Simulator:|
+相关群#GitHub:|
+用户名#Kullanıcı Adı:|
+版本#Sürüm:|
+激活#Etkinleştirme:|
+制作组名单#Geliştirici Ekip Listesi:|
+杨远洛里斯#YoungerLoris:|
+广大MOD作者#MOD Yazarları:|
+洛里斯杨远#LorisYounger:|
+Git贡献名单#GitHub Katkıcıları:|
+叶书天#Ye Shutian:|
+查看引用名单#Kaynakça Listesi:|
+访问Steam页面#Steam Sayfası:|
+访问Github页面#GitHub Sayfası:|
+由于游戏暂未开发完毕,该名单并非完整名单.将在正式版完成前修改#Oyun henüz geliştirme aşamasında olduğundan bu liste tam değildir:|
+默认虚拟桌宠#Varsayılan VPet:|
+vup#Varsayılan VPet:|
+P猫#P Kedi:|
+虚拟主播模拟器默认人物形象#VUP-Simulator Varsayılan Karakteri:|
+置于底层#En Alta Yerleştir:|
+快捷方式: 选择文件位置#Kısayol: Dosya konumu seç:|
+快捷键: 捕获按键#Kısayol Tuşu: Tuş yakala:|
+删除#Sil:|
+显示名称#Görünen Ad:|
+快捷键或文件位置或网站链接#Kısayol tuşu, dosya konumu veya web bağlantısı:|
+游戏版本#Oyun Sürümü :|
+已通过Steam[{0}]激活服务注册#Steam [{0}] etkinleştirme hizmetiyle kayıtlı:|
+ (兼容)# (Uyumlu):|
+系统自带#Sistemle birlikte gelir:|
+food#Yiyecek:|
+image#Görsel:|
+lang#Dil Paketi:|
+pet#VPet Animasyonu:|
+text#Metin Paketi:|
+更好买#BetterBuy:|
+商品分类#Ürün Kategorisi:|
+全部#Tümü:|
+收藏#Favoriler:|
+正餐#Ana Yemek:|
+零食#Atıştırmalık:|
+饮料#İçecek:|
+功能性#İşlevsel:|
+药品#İlaç:|
+排序方式#Sıralama:|
+按名字#Ad:|
+按价格#Fiyat:|
+按饱腹度#Tokluk:|
+按口渴度#Susuzluk:|
+按体力#Enerji:|
+按心情#Ruh Hali:|
+按健康#Sağlık:|
+升序#Artan:|
+降序#Azalan:|
+停止工作#Çalışmayı Durdur:|
+详细#Ayrıntılı:|
+宠物已经生病, 通过服用药物可以恢复#Evcil hayvan hastalandı, ilaç vererek iyileştirebilirsin:|
+已关闭数据计算, 可放心挂机#Veri hesaplama kapalı, gönül rahatlığıyla AFK bırakabilirsin:|
+金钱#Para:|
+经验#EXP:|
+体力#Enerji:|
+心情#Ruh Hali:|
+饱腹度#Tokluk:|
+口渴度#Susuzluk:|
+投喂#Mağaza:|
+面板#Durum:|
+睡觉#Uyu:|
+学习#Öğren:|
+工作#Çalış:|
+文案#Metin Yaz:|
+直播#Yayın Yap:|
+睡觉中#Uyuyor:|
+学习中#Öğreniyor:|
+工作中#Çalışıyor:|
+文案中#Metin Yazıyor:|
+直播中#Yayında:|
+和桌宠说#Mesaj Gönder:|
+按 Ctrl+Enter 发送#Göndermek için Ctrl+Enter:|
+正在加载游戏\n该步骤可能会耗时比较长\n请耐心等待#Oyun yükleniyor\nBu adım biraz uzun sürebilir\nLütfen sabırlı ol:|
+退出桌宠#Çıkış:|
+开发控制台#Konsol:|
+反馈中心#Geri Bildirim:|
+设置面板#Ayarlar:|
+吃饭#Yemek:|
+喝水#İçecek:|
+吃饭中#Yiyor:|
+喝水中#İçiyor:|
+虚拟桌宠模拟器#VPet-Simulator:|
+点击此处开关鼠标穿透\n右键开关置于顶层\n长按挪动位置\n可在设置中关闭#Tıklama geçişi için buraya tıkla\nÜstte tutmak için sağ tıkla\nTaşımak için basılı tut\nAyarlardan kapatılabilir:|
+操作教程#Kullanım Rehberi:|
+重置位置与状态#Konumu ve Durumu Sıfırla:|
+桌宠重置成功#Evcil hayvan sıfırlandı:|
+上传至Steam#Steam'e Yükle:|
+ (版本高)# (Yüksek Sürüm):|
+plugin#eklenti:|
+感谢以下MOD开发人员#Aşağıdaki MOD geliştiricilerine teşekkürler:|
+DLL引用名单#DLL Referans Listesi:|
+桌宠管理开发控制台#VPet Yönetim Geliştirici Konsolu:|
+动画列表#Animasyon Listesi:|
+双击查看动画效果#Animasyonu görmek için çift tıkla:|
+选择状态模式:#Durum::|
+动画播放#Animasyon Oynatma:|
+双击添加/移除播放列表内容#Oynatma listesine eklemek/çıkarmak için çift tıkla:|
+显示逻辑#Görüntü Mantığı:|
+双击运行显示效果#Görüntü efektini çalıştırmak için çift tıkla:|
+说话#Konuş:|
+输入要说的话,按说话键发送#Metni gir ve konuşmak için düğmeye bas:|
+选择说话类型:#Animasyon::|
+在这里输入要说话的内容#Söylemek istediğin metni buraya yaz:|
+距离查看器#Mesafe Görüntüleyici:|
+启动距离查看器#Mesafe Görüntüleyiciyi Aç:|
+屏幕边缘距离#Ekran Kenarı Mesafesi:|
+左侧#Sol:|
+右侧#Sağ:|
+上侧#Üst:|
+下侧#Alt:|
+未翻译文档#Çevrilmemiş Belgeler:|
+导出未翻译文档#Çevrilmemiş belgeleri dışa aktar:|
+反馈与错误提交#Geri Bildirim ve Hata Bildirimi:|
+类型:#Tür::|
+需要反馈的类型#Geri bildirim türü:|
+游戏内报错#Oyun içi hata bildirimi:|
+逻辑计算错误#Mantık hesaplama hatası:|
+数值设计不合理#Dengesiz sayısal tasarım:|
+玩法与功能建议#Oynanış ve özellik önerisi:|
+游玩心得分享#Oyun deneyimi paylaşımı:|
+描述:#Açıklama::|
+对于反馈的详细描述#Geri bildirimin ayrıntılı açıklaması:|
+详细描述\reg:如何触发这个报错#Ayrıntılı Açıklama\rÖrn: Bu hata nasıl tetikleniyor:|
+内容:#İçerik::|
+提交:#Gönder::|
+上传游戏存档#Oyun Kaydını Yükle:|
+联系:#İletişim::|
+提供联系方式以获得反馈,可不填#Geri dönüş için iletişim bilgisi (isteğe bağlı):|
+提供联系方式以获得反馈,可不填\reg:QQ430081239#Geri dönüş için iletişim bilgisi (isteğe bağlı)\rÖrn: service@exlb.net:|
+提交#Gönder:|
+玩家取消上传存档#Oyuncu kayıt yüklemeyi iptal etti:|
+秒#sn:|
+停止#Durdur :|
+当前已{0}#{0} süresi::|
+您的桌宠等级不足{0}/{2}\n无法进行{1}#Evcil hayvanın seviyesi yetersiz ({0}/{2})\n{1} yapılamıyor:|
+{0}取消#{0} İptal:|
+搜索商品#Ürün ara:|
+购买后不自动关闭窗口#Satın alınca pencereyi kapatma:|
+凉茶#Bitki Çayı:|
+购买#Satın Al:|
+经验值#EXP:|
+健康#Sağlık:|
+怕上火，喝广东咖啡！#Hararetten mi korkuyorsun? Guangdong kahvesi iç!:|
+收藏食物#Favori Ürün:|
+物品详情#Ürün Ayrıntıları:|
+椰汁#Hindistan Cevizi Sütü:|
+白白胖胖，曲线圆润，要喝不加香油的椰O牌椰汁#Bembeyaz, dolgun ve pürüzsüz; susam yağsız gerçek Hindistan cevizi sütü içilir:|
+果汁#Meyve Suyu:|
+那个那个那个那个果汁分你一半#Şu şu şu meyve suyunun yarısı senin olsun:|
+可乐#Kola:|
+蓝色那个在日用品区谢谢#Mavi olan temizlik reyonunda, teşekkürler:|
+盐汽水#Tuzlu Soda:|
+我一口盐汽水！#Bir yudum tuzlu soda alayım!:|
+维他奶#Vitasoy:|
+点止汽水咁简单#Sıradan bir gazozdan fazlası:|
+雷碧#Fayri Gazoz:|
+透心扬，心飞凉#İçini ferahlatır, ruhunu serinletir.:|
+ab钙奶#AD Kalsiyumlu Süt:|
+健康美味，经济实惠#Sağlıklı, lezzetli ve hesaplı:|
+速效救心丸#Kalp Damlası Hapı:|
+急急急，等下有得你急的。#Acele etme, birazdan yeterince telaşlanacaksın zaten.:|
+阿司匹林#Aspirin:|
+发烧去医院经常见的药，从小到大都不懂为什么长得和螺丝头一样#Ateşlenince hastanede sıkça verilen ilaç; çocukluğumdan beri neden vida başına benzediğini anlamadım:|
+香煎牛仔骨#Tavada Dana Kaburga:|
+好感度#Sevgi:|
+开瓶红酒吧，上流#Bir şişe şarap açalım, tam elit işi:|
+布洛芬缓释胶囊#İbuprofen Kapsül:|
+在以前的大瘟疫时代，曾经作为货币使用，最高的时候价值连城#Eski büyük salgın döneminde para birimi gibi kullanılırdı, zirvede paha biçilemezdi:|
+大力丸#Süper Güç Hapı:|
+加入千年老山参，野生蜂王浆，人形何首乌，极品燕窝，九天贡胶，御用藏红花，天山雪莲，七彩灵芝，古墓牛黄，深海龙涎香，全部融于一炉。不止这些，更加入1米长的虫草，5米长的象拔蚌，剑齿虎骨，爱新觉罗紫河车，火星朝露水，黑玉断续膏，女娲的唾液，亚当的肋骨！#Bin yıllık dağ ginsengi, yabani arı sütü, insan biçimli kök, birinci sınıf kırlangıç yuvası, göksel tutkal, imparatorluk safranı, Tanrı Dağları kar lotusu, yedi renkli reishi, antik mezar taşı, derin deniz amberi — hepsi tek kazanda eritildi. Yetmedi, 1 metrelik kordiseps, 5 metrelik dev istiridye, kılıç dişli kaplan kemiği, Mars sabah çiyi, kara yeşim merhemi, Nüwa'nın tükürüğü ve Adem'in kaburgası da eklendi!:|
+西冷牛排#Kontrfile:|
+开瓶拉菲吧，上流#Bir şişe Lafite açalım, tam elit işi:|
+煎西冷牛排#Kızarmış Kontrfile:|
+开瓶可乐吧，上流#Bir şişe kola açalım, tam elit işi:|
+脑黑金#Beyin Altını:|
+过年过节不收礼！__________！(3分)#Bayramda hediye kabul edilmez! __________! (3 puan):|
+红烧牛肉#Soslu Dana Eti:|
+不是4块钱的，请放心#4 liralık olanlardan değil, için rahat olsun:|
+辣子鸡#Acılı Tavuk:|
+当红辣子鸡哟#Meşhur çıtır acılı tavuk:|
+酸菜鱼#Turşulu Balık:|
+人人皆是酸菜鱼#Hepimiz biraz turşulu balığız:|
+健胃整肠丸#Mide Rahatlatıcı Hap:|
+这是什么？肚子疼？来两粒。这是什么？拉肚子？来两粒#Ne oldu? Karın ağrısı mı? İki hap. İshal mi? İki hap:|
+烧鹅#Kızarmış Kaz:|
+官方特意调整成鹅的，这让我文案不好做啊，我就要在这里写上烧鸡两个大字！#Geliştirici özellikle 'kaz' yapmış, metin yazmamı zorlaştırdı; ben yine de buraya kocaman KIZARMIŞ TAVUK yazacağım!:|
+红烧狮子头#Soslu Aslan Başı Köfte:|
+芋头西米露#Tarolu Sago Tatlısı:|
+沙拉#Salata:|
+沙拉沙拉啦啦啦#Salata salata la la la:|
+东坡肘子#Dongpo İncik:|
+小知识：东坡肘子其实并非苏东坡之功，而是其妻子王弗的妙作#İlginç bilgi: Dongpo inciği aslında Su Dongpo'nun değil, eşi Wang Fu'nun eseridir.:|
+罗宋汤#Borş:|
+咲夜！“给我吃!”#Sakuya! "Ye şunu!":|
+披萨#Pizza:|
+不要放菠萝！！！#Ananas KOYMAYIN!!:|
+盐焗鸡#Tuzda Tavuk:|
+谁说的腌鸡！站出来！#Salamura tavuk diyen kim?! Çıksın ortaya!:|
+番茄意面#Domatesli Makarna:|
+只要不是巧克力酱什么都好说。。#Çikolata sosu olmadığı sürece her şey kabul.:|
+梅菜扣肉#Turşulu Buğulama Et:|
+不会咬人的谢谢#Isırmaz, teşekkürler:|
+麻婆豆腐#Mapo Tofu:|
+麻婆豆腐之所以叫麻婆豆腐是因为麻婆喜欢吃#Mapo tofu'ya Mapo tofu denir çünkü Mapo yemeyi sever:|
+666感冒灵颗粒#666 Grip Tozu:|
+老牌子，值得信任，有妈妈的味道。#Köklü marka, güvenilir, anne eli değmiş gibi.:|
+芝士焗虾#Peynirli Fırın Karides:|
+焗虾闭嘴#Fırın karides, kapa çeneni:|
+华夫饼#Waffle:|
+蜜饼！小刻最爱！#Ballı çörek! Ceobe'nin favorisi!:|
+纸包鸡#Kağıtta Tavuk:|
+纸包鸡包纸包鸡包鸡包纸#Kağıtta tavuk sarar kağıtta tavuğu, tavuk sarar kağıdı:|
+南瓜吐司#Balkabaklı Tost:|
+加了南瓜！是的！我加了南瓜！#Balkabağı ekledim! Evet! Balkabağı ekledim!:|
+酿豆腐#Dolgulu Tofu:|
+你中有我，我中有你#Senin içinde ben, benim içimde sen:|
+三明治#Sandviç:|
+两面包夹芝士#İki ekmek arası peynir:|
+鸡翅#Tavuk Kanat:|
+红烧翅膀~我喜欢吃~#Soslu kanat~ yemeyi çok severim~:|
+面包#Ekmek:|
+你还记得你吃过多少块面包吗#Bugüne kadar kaç dilim ekmek yediğini hatırlıyor musun?:|
+汉堡#Hamburger:|
+还想要汉O王？这价格不是华O士已经对你很好了。#Bir de Burger King mi istiyorsun? Bu fiyata bu bile sana fazlasıyla iyi.:|
+臭豆腐#Kokulu Tofu:|
+闻起来臭，吃起来也臭，就是越吃越香。#Kokusu ağır, tadı da ağır ama yedikçe daha da lezzetli gelir.:|
+压缩饼干#Sıkıştırılmış Bisküvi:|
+饼干.rar#Bisküvi.rar:|
+钙片#Kalsiyum Tableti:|
+郑重声明，本产品与同名影视产品没有一点关系。#Resmi duyuru: Bu ürünün aynı adlı dizi veya filmle hiçbir ilgisi yoktur.:|
+土力架#Snikers:|
+横扫自己，做回饥饿#Kendini süpür, açlığına geri dön!:|
+炸鸡腿#Kızarmış Tavuk But:|
+你每吃一个炸鸡腿，就有0.5只鸡受到伤害。保护鸡鸡，从一次吃两个炸鸡腿做起！#Yediğin her kızarmış tavuk butu için 0,5 tavuk zarar görür. Tavukları korumaya tek seferde iki but yiyerek başla!:|
+黄牛#Sarı Boğa:|
+放心，喝他的饮料不是他出钱你出命#İçin rahat olsun, bunu içince paranı değil canını almıyor:|
+猪肉脯#Kurutulmuş Et:|
+你感觉在吃牛皮。。#Sanki deri çiğniyor gibisin...:|
+能量饮料#Enerji İçeceği:|
+能量饮料能够瞬间给予角色40点能量加成。使用时执行某些动作将会取消使用，有4秒使用时间。（以上都没有）#Enerji içeceği karaktere anında 40 enerji bonusu verir. 4 saniye kullanım süresi vardır, bazı hareketler kullanımı iptal eder. (Yukarıdakilerin hepsi uydurma):|
+维生素C含片#C Vitamini Pastili:|
+本产品为保健品不能代替药品#Bu ürün takviye edici gıdadır, ilaç yerine geçmez:|
+大鹏特饮#Dapeng Özel İçecek:|
+困了累了，大鹏特饮#Uykulu ve yorgun musun? Dapeng Özel İçecek yanında:|
+巧克力#Çikolata:|
+纵享丝滑#İpeksi pürüzsüzlüğün tadını çıkar:|
+冰激凌#Dondurma:|
+中国人免费领#Ücretsiz tadım:|
+咖啡饮料#Kahveli İçecek:|
+不小心倒在键盘上效果更好哦！#Yanlışlıkla klavyeye dökersen etkisi daha da artar!:|
+核桃仁#Ceviz İçi:|
+这次不用自己带锤子了#Bu sefer yanında çekiç getirmen gerekmiyor:|
+瓜子#Ay Çekirdeği:|
+嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱嘎吱#Çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt çıt:|
+火腿肠#Sosis:|
+肉做的棒子#Etten yapılmış çubuk:|
+爆米花#Patlamış Mısır:|
+电影必备，吃不完也要买#Sinemanın olmazsa olmazı, bitiremesen de alınır:|
+散射雪糕#Üçlü Dondurma:|
+三倍的快乐#Üç kat mutluluk:|
+奶糖#Sütlü Şeker:|
+小白兔牌#Küçük Beyaz Tavşan markalı:|
+薯片#Patates Cipsi:|
+开趴必备#Partilerin vazgeçilmezi:|
+雪饼#Pirinç Krakeri:|
+小时候的一口吃不下#Çocukken bir tanesini tek lokmada bitiremezdim:|
+娃仔小馒头#Mini Sütlü Kurabiye:|
+这是我们的宝贝~~#Bu bizim hazinemiz~~:|
+牛扎糖#Nuga:|
+好甜，像你一样#Çok tatlı, tıpkı senin gibi:|
+泡泡糖#Balonlu Sakız:|
+就吹吧你#İyi üfle bakalım.:|
+花生米#Yer Fıstığı:|
+但凡有一粒花生米。。。#Keşke yanında bir avuç fıstık olsaydı...:|
+老冰棍#Klasik Buzlu Dondurma:|
+厂家正在考虑与辐射4联动中#Üretici Fallout 4 ile iş birliği yapmayı düşünüyor:|
+小布丁#Sütlü Dondurma:|
+没关系，小小的也很好吃#Sorun değil, küçük olanı da çok lezzetli:|
+软糖#Jelibon:|
+come on baby~#Hadi bebeğim~:|
+绿色心情#Yeşil Ruh Hali:|
+几年前还是一块钱的呜呜呜#Birkaç yıl önce sadece bir liraydı ühü ühü:|
+奶片#Süt Tableti:|
+希望你们永远不会知道这个药。。。#Umarım bu ilacı hiç tanımak zorunda kalmazsınız...:|
+牛板筋#Dana Tendon:|
+只要来一根，大家都是好兄弟#Bir çubuk paylaştık mı hepimiz kardeşiz:|
+戒指糖#Yüzük Şeker:|
+这不比那个不能吃的破石头有用多了#Yenmeyen o saçma taştan çok daha kullanışlı değil mi:|
+太阳系#Güneş Sistemi:|
+没钱也能吃,可以用来拯救存档(生病), 没事别吃这个#Parasız da yenebilir, kaydı kurtarmak için kullanılır (hastalık). İşin yoksa bunu yeme:|
+地球#Dünya:|
+没钱也能吃,可以用来拯救存档(饥饿/口渴不足), 没事别吃这个#Parasız da yenebilir, kaydı kurtarmak için kullanılır (açlık/susuzluk). İşin yoksa bunu yeme:|
+分钟#dk:|
+钱#$:|
+未翻译文档提交#Çevrilmemiş Belge Gönderimi:|
+{0:f1} 秒#{0:f1} sn:|
+SettingWidth#850:|
+SettingMenuWidth#200:|

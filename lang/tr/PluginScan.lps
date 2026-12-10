@@ -1,0 +1,92 @@
+查看代码检测结果#Kod tarama sonuçlarını gör:|
+代码检测出以下结果:#Kod tarama sonuçları::|
+代码检测发现高危险项, 已阻止加载。#Kod taraması yüksek riskli öğeler buldu. Yükleme engellendi.:|
+高危险行为#Yüksek riskli davranış:|
+中危险行为#Orta riskli davranış:|
+低风险行为#Düşük riskli davranış:|
+普通行为#Normal davranış:|
+已阻止加载#Yükleme engellendi:|
+行为详情未完整显示#Davranış ayrıntıları eksik:|
+未检测到需要提示的行为#Dikkat gerektiren davranış algılanmadı:|
+代码插件检测#Eklenti kod taraması:|
+以下 MOD 的代码未加载。普通资源仍可用；原因可在 MOD 管理中查看。#Şu MOD'ların kodu yüklenmedi. Normal kaynaklar kullanılabilir; nedenleri MOD Yönetimi'nde görülebilir.:|
+代码插件检测: {0}#Eklenti kod taraması: {0}:|
+没有需要检测的代码 DLL#Taranacak kod DLL'si yok:|
+官方认证#Resmi sertifika:|
+有效签名#Geçerli imza:|
+详情过多, 仅显示前 1000 项；检测仍覆盖全部 DLL。#Yalnızca ilk 1000 ayrıntı gösteriliyor. Tüm DLL'ler yine de tarandı.:|
+包含原生代码#Yerel (native) kod içerir:|
+调用原生函数#Yerel işlevleri çağırır:|
+间接调用原生或动态代码#Dolaylı olarak yerel veya dinamik kod çağırır:|
+DLL 引用了外置资源, 未读取其内容#DLL, içeriği okunmayan harici bir kaynağa başvuruyor:|
+包含额外托管模块, 无法在 DLL 范围内完成检查#Ek yönetilen modüller nedeniyle tarama DLL içinde tamamlanamadı:|
+文件或代码超出检测上限#Dosya veya kod tarama sınırını aşıyor:|
+无法完整读取 DLL, 方法体或资源#DLL, yöntem gövdesi veya kaynak tam okunamadı:|
+检测未完成, 未启用代码插件#Tarama tamamlanamadı. Kod eklentisi etkinleştirilmedi:|
+删除文件或目录#Dosya veya klasör siler:|
+监视文件变化#Dosya değişikliklerini izler:|
+访问内存映射文件#Bellek eşlemeli dosyalara erişir:|
+删除注册表项#Kayıt defteri girdilerini siler:|
+写入注册表#Kayıt defterine yazar:|
+访问注册表#Kayıt defterine erişir:|
+访问网络#Ağa erişir:|
+启动外部程序#Harici programlar başlatır:|
+模拟键盘输入#Klavye girişini taklit eder:|
+读取剪贴板#Panoyu okur:|
+修改剪贴板#Panoyu değiştirir:|
+加载或生成动态代码#Dinamik kod yükler veya üretir:|
+反射或修改运行时行为#Yansıma kullanır veya çalışma zamanı davranışını değiştirir:|
+使用 Harmony, 可修改程序运行时的方法行为#Çalışma zamanında yöntem davranışını değiştirebilen Harmony kullanır:|
+访问原生代码或内存#Yerel koda veya belleğe erişir:|
+加载 XAML 或界面资源#XAML veya arayüz kaynaklarını yükler:|
+反序列化对象#Nesneleri seri durumdan çıkarır:|
+访问插件授权或快捷操作设置#Eklenti yetkilendirme veya kısayol ayarlarına erişir:|
+执行快捷操作, 启动程序或模拟输入#Kısayol çalıştırır, program başlatır veya giriş taklit eder:|
+获取 Steam 身份认证票据#Steam kimlik doğrulama biletleri alır:|
+访问联机服务及 Steam 身份认证#Çok oyunculu hizmetlere ve Steam kimlik doğrulamasına erişir:|
+上传游戏存档和设置#Oyun kayıtlarını ve ayarlarını yükler:|
+保存游戏数据, 可能同步云存档#Oyun verilerini kaydeder, bulut kaydını eşitleyebilir:|
+重启桌宠#VPet'i yeniden başlatır:|
+打开外部链接, 文件或程序#Harici bağlantılar, dosyalar veya programlar açar:|
+向其他玩家发送数据#Diğer oyunculara veri gönderir:|
+导出图片文件#Görsel dosyalarını dışa aktarır:|
+读取图片资源#Görsel kaynaklarını okur:|
+访问桌宠设置#VPet ayarlarına erişir:|
+访问宿主加载或授权逻辑#Ana uygulama yükleme veya yetkilendirme mantığına erişir:|
+获取或使用 Steam 身份认证票据#Steam kimlik doğrulama biletlerini alır veya kullanır:|
+写入或删除 Steam 云文件#Steam Bulut dosyalarını yazar veya siler:|
+发布或修改创意工坊内容#Atölye içeriği yayınlar veya değiştirir:|
+通过 Steam 收发数据#Steam üzerinden veri gönderir veya alır:|
+使用 Steam 语音#Steam sesini kullanır:|
+包含浏览器, 钱包或账号数据的路径特征#Tarayıcı, cüzdan veya hesap verileriyle ilişkili yol kalıpları içerir:|
+资源中包含程序映像或脚本#Kaynak bir program görüntüsü veya betik içerir:|
+附带 C# 源码，运行时可能编译执行#Çalışma zamanında derlenip çalıştırılabilecek C# kaynak kodu içerir:|
+包含自定义序列化资源#Özel serileştirilmiş kaynaklar içerir:|
+包含 WPF 界面资源#WPF arayüz kaynakları içerir:|
+无法识别资源内容, 未完成检查#Tanınmayan kaynak içeriği. Tarama tamamlanamadı:|
+[无法分析内部行为]#[İç davranış analiz edilemedi]:|
+高风险(未能检查的 DLL 或资源)#Yüksek risk (incelenemeyen DLL veya kaynak):|
+中风险(原生代码)#Orta risk (yerel kod):|
+低风险(WPF 界面资源)#Düşük risk (WPF kaynakları):|
+读取注册表#Kayıt defterini okur:|
+请求注册表写权限或权限不明#Kayıt defteri yazma izni ister veya erişim düzeyi belirsiz:|
+检查剪贴板格式#Kullanılabilir pano biçimlerini denetler:|
+读取桌宠目录#VPet klasörünün içini okur:|
+写入桌宠目录#VPet klasörünün içine yazar:|
+写入系统临时目录#Sistem geçici klasörüne yazar:|
+读取桌宠目录外#VPet klasörü dışını okur:|
+写入桌宠目录外#VPet klasörü dışına yazar:|
+读取文件(目录不明)#Dosya okur (klasör belirsiz):|
+写入文件(目录不明)#Dosya yazar (klasör belirsiz):|
+打开桌宠目录内的文件(读写方式不明)#VPet klasörü içinde dosya açar (erişim modu belirsiz):|
+打开桌宠目录外的文件(读写方式不明)#VPet klasörü dışında dosya açar (erişim modu belirsiz):|
+打开文件(目录和读写方式不明)#Dosya açar (klasör ve erişim modu belirsiz):|
+插件入口 DLL 冲突, 本次无法加载这个插件。#Eklenti giriş DLL'leri çakışıyor. Bu eklenti yüklenemedi.:|
+要加载的文件: {0}#İstenen dosya: {0}:|
+已加载的文件: {0}#Zaten yüklü: {0}:|
+检测后, 插件目录中的 DLL 清单发生了变化。#Tarama sonrası eklenti klasöründeki DLL listesi değişti.:|
+检测后, 这个 DLL 的内容发生了变化。#Tarama sonrası bu DLL'nin içeriği değişti.:|
+桌宠仍在使用更新前的入口 DLL, 请重启桌宠以加载新版本。#VPet hâlâ önceki giriş DLL'sini kullanıyor. Güncel sürüm için VPet'i yeniden başlat.:|
+无法重新核对插件文件, 请检查文件后重试。#Eklenti dosyaları yeniden doğrulanamadı. Dosyaları kontrol edip tekrar dene.:|
+读取 MOD 目录#MOD klasörünü okur:|
+写入 MOD 数据目录#MOD veri klasörüne yazar:|

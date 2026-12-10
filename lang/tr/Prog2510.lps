@@ -1,0 +1,18 @@
+al_stream_invite_other#Arkadaşın {0}, {hostname} kişisini oyuna davet etti.:|
+al_stream_invite_vpet#{0} kişisinden konuk daveti alındı.:|
+al_take_autofood#{name} kendine yiyecek aldı: {0} x {1}:|
+al_take_autodrink#{name} kendine içecek aldı: {0} x {1}:|
+al_take_autofeel#{name} kendine hediye aldı: {0} x {1}:|
+al_take_friend#Bir arkadaş {name} için {0} x {1} aldı.:|
+al_take_betterbuy#{hostname}, {name} için {0} x {1} aldı.:|
+al_work_start#{name}, {0} etkinliğine başladı.:|
+al_work_end#{name}, {0} etkinliğini bitirdi. Toplam süre: {2} dk:|
+al_photo_unlock#Fotoğraf açıldı: {0}:|
+i_schedulenote#İlgili iş/eğitim kurumuyla program sözleşmesi imzaladıktan sonra çalışma/öğrenme panelinden programını seçebilirsin.\nSüreyi ayarlayıp başlatınca Lolis, kurumun hatırlatmalarıyla çalışmasını ve dersini zamanında tamamlar:|
+al_petsay#{name} dedi ki: {0}:|
+al_hostsay#{hostname} dedi ki: {0}:|
+al_take_item#{hostname}, {name} üzerinde {0} kullandı.:|
+al_console#konsol: {0}:|
+al_touch_head#{hostname}, {name} başını okşadı.:|
+al_touch_body#{hostname}, {name} gövdesini okşadı.:|
+al_pinch#{hostname}, {name} yanağını sıktı.:|

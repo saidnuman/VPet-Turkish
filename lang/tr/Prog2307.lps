@@ -1,0 +1,68 @@
+体力-{0:0./id} 心情+{1:0./id}#Enerji: -{0:0./id}, Ruh Hali: +{1:0./id}:|
+您的桌宠 {0} 生病啦,没法进行{1}#Evcil hayvanın {0} hastalandı, {1} yapamıyor:|
+{2}完成啦, 累计赚了 {0:f2} 金钱\n共计花费了{1}分钟#{2} tamamlandı: {0:f2} VPet Parası kazanıldı:|
+小时#Saat:|
+获得经验值#Kazanılan EXP:|
+剩余{0}时间#Kalan {0} süresi:|
+累计金钱收益#Kazanılan para:|
+未知的图像位置: #Bilinmeyen görsel konumu: :|
+未知的图像类型: #Bilinmeyen görsel türü::|
+由于插件引起的自定按钮加载错误#Eklenti kaynaklı özel düğme yükleme hatası:|
+快捷键运行失败:无法运行指定内容#Kısayol tuşu çalıştırılamadı: Belirtilen içerik yürütülemedi:|
+启动错误#Başlatma hatası:|
+缺少模组Core,无法启动桌宠#Core MOD'u eksik, VPet başlatılamıyor:|
+萝莉斯#Lolis:|
+由于插件引起的游戏启动错误#Eklenti kaynaklı oyun başlatma hatası:|
+你好#Merhaba:|
+欢迎使用虚拟桌宠模拟器!\n如果遇到桌宠爬不见了,可以在我这里设置居中或退出桌宠#VPet-Simulator'a hoş geldin!\nEvcil hayvanını bulamıyorsan buradan ortalayabilir veya kapatabilirsin.:|
+欢迎使用虚拟桌宠模拟器\n这是个中期的测试版,若有bug请多多包涵\n欢迎加群虚拟主播模拟器430081239或在菜单栏-管理-反馈中提交bug或建议#VPet-Simulator'a hoş geldin\nBu bir beta sürümüdür, hatalar için kusura bakmayın\nhttps://github.com/LorisYounger/VPet adresini ziyaret edebilir veya Menü - Sistem - Geri Bildirim'den yazabilirsiniz:|
+{0} 未加载代码插件#{0} kod eklentisi yüklenmedi:|
+模组 {0} 的代码插件损坏\n虚拟桌宠模拟器未能成功加载该插件\n请联系MOD作者修复该问题#{0} MOD'unun kod eklentisi bozuk\nVPet-Simulator bu eklentiyi yükleyemedi\nSorunu düzeltmesi için lütfen MOD yazarıyla iletişime geç:|
+由于 {0} 包含代码插件\n虚拟桌宠模拟器已自动停止加载该插件\n请手动前往设置允许启用该mod 代码插件#{0} kod eklentisi içerdiğinden\nVPet-Simulator bu eklentiyi otomatik durdurdu\nLütfen ayarlardan bu MOD'un kod eklentisini elle etkinleştir:|
+该模组已停用#Bu MOD devre dışı:|
+[认证]#[Sertifikalı]:|
+[签名]#[İmzalı]:|
+所有可执行文件#Tüm yürütülebilir dosyalar:|
+金钱不足#Yetersiz para:|
+请使用口语化的、可爱的、女性化的、调皮的语言风格和我交流. 你是一只桌宠, 你的名字叫{Name}, 你喜欢玩 虚拟主播模拟器. 你需要尝试体会我与你对话中的感情、产生自己的情感并尽可能给出可爱的回答#Benimle konuşurken samimi, sevimli, neşeli ve biraz da yaramaz bir dil kullan. Sen bir masaüstü evcil hayvanısın, adın {Name} ve VPet-Simulator oynamayı seviyorsun. Sohbetimizdeki duygularımı anlamaya çalış, kendi duygularını oluştur ve olabildiğince sevimli yanıtlar ver:|
+未找到对应类型图像资源#İlgili türde görsel kaynağı bulunamadı:|
+当前正在播放#Şu an oynatılıyor:|
+当前正在运行#Şu an çalışıyor:|
+暂无该说话方法#Böyle bir konuşma yöntemi yok:|
+尚未激活 您可能需要启动Steam或去Steam上免费领个#Henüz etkinleştirilmedi. Steam'i başlatman veya Steam'den ücretsiz edinmen gerekebilir:|
+ (版本低)# (Eski Sürüm):|
+未登录#Giriş yapılmadı:|
+停用失败#Devre dışı bırakılamadı:|
+模组 Core 为<虚拟桌宠模拟器>核心文件,无法停用#Core, <VPet-Simulator> çekirdek dosyasıdır, devre dışı bırakılamaz:|
+上传MOD需要Steam登录#MOD yüklemek için Steam girişi gerekir:|
+请先登录Steam后才能上传文件#Dosya yüklemek için önce Steam'e giriş yapmalısın:|
+MOD上传失败#MOD yükleme başarısız:|
+模组 Core 为<虚拟桌宠模拟器>核心文件,无法发布\n如需发布自定义内容,请复制并更改名称#Core, <VPet-Simulator> çekirdek dosyasıdır, yayınlanamaz\nÖzel içerik yayınlamak için kopyalayıp adını değiştir:|
+封面图片(icon.png)大于500kb,请修改后重试#Kapak görseli (icon.png) 500 KB'den büyük, küçültüp tekrar dene:|
+MOD上传成功#MOD başarıyla yüklendi:|
+{0} 成功上传至WorkShop服务器\n是否跳转至创意工坊页面进行编辑详细介绍和图标?#{0} Atölye sunucusuna başarıyla yüklendi\nAyrıntıları ve simgeyi düzenlemek için Atölye sayfasına gidilsin mi?:|
+MOD上传失败 {0}#MOD yükleme başarısız: {0}:|
+{0} 成功上传至WorkShop服务器\n是否跳转至创意工坊页面进行编辑新内容?#{0} Atölye sunucusuna başarıyla yüklendi\nYeni içeriği düzenlemek için Atölye sayfasına gidilsin mi?:|
+MOD更新成功#MOD başarıyla güncellendi:|
+任务完成#Görev tamamlandı:|
+是否启用 {0} 的代码插件?\n一经启用,该插件将会允许访问该系统(包括外部系统)的所有数据\n如果您不确定,请先使用杀毒软件查杀检查#{0} için kod eklentisi etkinleştirilsin mi?\nEtkinleştirilirse eklenti sistemdeki (harici sistemler dahil) tüm verilere erişebilir\nEmin değilsen önce antivirüs ile tarat:|
+启用 {0} 的代码插件?#{0} kod eklentisi açılsın mı?:|
+重启游戏#Oyunu yeniden başlat:|
+是否退出游戏<虚拟桌宠模拟器>?\n请注意保存游戏#<VPet-Simulator> kapatılsın mı?\nOyunu kaydettiğinden emin ol:|
+权限不足#Yetersiz izin:|
+创建快捷方式失败,权限不足\n请以管理员身份运行后重试#Kısayol oluşturulamadı, izin yetersiz\nYönetici olarak çalıştırıp tekrar dene:|
+桌宠重置失败#Evcil hayvan sıfırlanamadı:|
+是否加载该备份存档? 当前游戏数据会丢失#Bu yedek kayıt yüklensin mi? Mevcut oyun verileri kaybolacak:|
+您不是Steam用户，无法使用反馈中心\n欢迎加入虚拟主播模拟器群430081239反馈问题#Steam kullanıcısı olmadığın için Geri Bildirim Merkezi kullanılamıyor\nGeri bildirim için https://github.com/LorisYounger/VPet adresini kullanabilirsin:|
+非Steam用户无法使用反馈中心#Steam dışı kullanıcılar Geri Bildirim Merkezi'ni kullanamaz:|
+问题详细描述是反馈具体问题\n例如如何触发这个报错,游戏有什么地方不合理等#Sorunun ayrıntılı açıklaması somut geri bildirim sağlar\nÖrn: Hata nasıl tetiklendi, oyunda ne mantıksız geliyor vb.:|
+请填写问题描述#Lütfen sorun açıklaması yaz:|
+感谢您的反馈和提交#Geri bildirimin için teşekkürler:|
+您的反馈已提交成功,感谢您的反馈与提交\nVOS将会尽快处理您的反馈并做的更好#Geri bildirimin başarıyla gönderildi, teşekkürler\nVOS geri bildirimini en kısa sürede değerlendirip iyileştirecektir:|
+您今天的反馈次数已达上限#Bugünkü geri bildirim sınırına ulaştın:|
+您今天的反馈次数已达上限,请明天再来反馈.\n或欢迎加入虚拟主播模拟器群430081239反馈问题#Bugünkü geri bildirim sınırına ulaştın, lütfen yarın tekrar dene.\nVeya https://github.com/LorisYounger/VPet üzerinden bildirebilirsin:|
+反馈提交失败,遇到错误#Geri bildirim gönderilirken hata oluştu:|
+反馈上传失败\n欢迎加入虚拟主播模拟器群430081239手动反馈问题\n服务器消息:#Geri bildirim gönderilemedi\nGeri bildirim için https://github.com/LorisYounger/VPet adresini kullanabilirsin\nSunucu Mesajı::|
+反馈上传失败,可能是网络或其他问题导致无法上传\n欢迎加入虚拟主播模拟器群430081239手动反馈问题\n#Geri bildirim gönderilemedi; ağ veya başka bir sorun oluşmuş olabilir\nGeri bildirim için https://github.com/LorisYounger/VPet adresini kullanabilirsin\n:|
+存档名称:{0}\n存档等级:{1}\n存档金钱:{2}\nHashCheck:{3}\n是否加载该备份存档? 当前游戏数据会丢失#Kayıt adı: {0}\nKayıt seviyesi: {1}\nKayıt parası: {2}\nHashCheck: {3}\nBu yedek yüklensin mi? Mevcut veriler kaybolacak:|
+{0} 上传至WorkShop服务器失败\n请检查网络后重试\n请注意:上传和下载工坊物品可能需要良好的网络条件\n失败原因:{1}#{0} Atölye sunucusuna yüklenemedi\nAğ bağlantını kontrol edip tekrar dene\nNot: Atölye yükleme/indirme işlemleri iyi bir bağlantı gerektirebilir\nHata nedeni: {1}:|

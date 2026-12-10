@@ -1,0 +1,102 @@
+VPET 设置编辑器#VPet Ayar Düzenleyici:|
+打开文件#Dosya Aç:|
+从资源管理器打开文件#Gezginden Dosya Aç:|
+重置#Sıfırla:|
+全部保存#Tümünü Kaydet:|
+Mod管理#MOD Yönetimi:|
+保存为退出位置#Çıkış Konumu Olarak Kaydet:|
+设为当前位置#Mevcut konum yap:|
+设为当前窗口左上角顶点坐标的位置#Pencerenin sol üst köşe koordinatlarını mevcut konum olarak ayarlar.:|
+每次间隔#Aralık:|
+备份设置#Yedek Ayarları:|
+桌宠设置#VPet Ayarları:|
+桌宠状态#VPet Durumu:|
+启用桌宠状态#VPet durumunu etkinleştir:|
+分钟左右主动进行一次互动 (走路发呆爬墙等) #dakikada bir kendiliğinden etkileşim (yürüme, dalma, tırmanma vb.) :|
+清空全部#Tümünü Temizle:|
+搜索名称#Ad Ara:|
+链接#Bağlantı:|
+每周期一次#Her döngüde bir:|
+搜索模组#MOD Ara:|
+清除失效模组#Geçersiz MOD'ları temizle:|
+清除全部模组#Tüm MOD'ları temizle:|
+模组名称:#MOD Adı::|
+作者:#Yazar::|
+模组版本:#MOD Sürümü::|
+游戏版本:#Oyun Sürümü::|
+模组路径:#MOD Yolu::|
+启用模组#MOD'u Etkinleştir:|
+启用模组代码#MOD Kodunu Etkinleştir:|
+打开所在文件夹#Klasörü Aç:|
+打开创意工坊页面#Atölye Sayfasını Aç:|
+VPET 存档查看器#VPet Kayıt Görüntüleyici:|
+搜索存档#Kayıt Ara:|
+保存时间#Kayıt Zamanı:|
+游玩时长#Oynama Süresi:|
+数据#Veri:|
+保存日期#Kayıt Tarihi:|
+模式#Mod:|
+等级#Seviye:|
+哈希检查#Hash Kontrolü:|
+值#Değer:|
+VPET 问题解决工具#VPet Sorun Giderme Aracı:|
+打开设置编辑器#Ayar Düzenleyiciyi Aç:|
+打开存档查看器#Kayıt Görüntüleyiciyi Aç:|
+打开翻译文本#Çeviri Metnini Aç:|
+全部重置#Tümünü Sıfırla:|
+哈希#Hash:|
+第一次启动桌宠打不开?#VPet ilk kez açılmıyor mu?:|
+想打开桌宠本体?#VPet uygulamasını açmak mı istiyorsun?:|
+路径:"{0}" 异常:"{1}"#Yol: "{0}" Hata: "{1}":|
+修改#Düzenle:|
+最小值#En Az:|
+最大值#En Çok:|
+确定清除全部模组吗#Ayarlardaki tüm MOD'lar kaldırılsın mı?:|
+确定清除全部失效模组吗#Ayarlardaki geçersiz MOD'lar kaldırılsın mı?:|
+未找到模组\n路径: {0}#MOD bulunamadı.\nYol: {0}:|
+确定重置为默认设置吗\n名称: {0}\n路径: {1}#Varsayılan ayarlara sıfırlansın mı?\nAd: {0}\nYol: {1}:|
+确定重置全部设置吗#Tüm ayarlar varsayılana sıfırlansın mı?:|
+设置载入失败\n[是]: 强制载入并重置	[否]: 取消载入\n名称: {0}\n路径: {1}\n异常: {2}#Ayarlar yüklenemedi.\n[Evet]: Zorla yükle ve sıfırla/tab[Hayır]: İptal et\nAd: {0}\nYol: {1}\nHata: {2}:|
+提示#Bilgi:|
+对于超模内容,游戏会自动计算合理价格.\r如果未使用任何超模数据,数据菜单栏将会显示图标方便您进行炫耀数据.#Oyun dengesiz içerikler için otomatik dengeli fiyat hesaplar.\rKaydında hiç dengesiz veri yoksa/com ilerlemeni göstermek için istatistik menüsünde özel simge görünür.:|
+发送诊断数据:\r发送游戏存档, 包括饱腹,状态等各种游戏内数据. 可能会包括该游戏内存和CPU使用情况#Tanılama verisi gönder:\rTokluk/com durum/com ve diğer oyun içi verileri içeren kaydını gönderir. Oyunun bellek ve CPU kullanımını da içerebilir.:|
+不发送诊断数据:\r适用于启用修改器,修改过游戏数据等不符合分析数据条件. 或不希望提供游戏数据的玩家#Tanılama verisi gönderme:\rHile kullanan/com analiz için uygun olmayan veya oyun verisi paylaşmak istemeyen oyuncular içindir.:|
+反馈频率(每周期)#Geri bildirim sıklığı (döngü):|
+语言#Dil:|
+外部消息框#Harici mesaj penceresi:|
+在任务切换器中和Alt+Tab中隐藏窗口#Görev değiştiricide ve Alt+Tab'da pencereyi gizle:|
+缩放#Ölçek:|
+解锁缩放限制,支持更大缩放倍率#Daha büyük boyutlar için ölçek sınırını kaldır:|
+启动#Başlangıç:|
+设定#Ayarla:|
+主题与动画#Tema ve animasyon:|
+设置主题#Tema seç:|
+桌宠动画#VPet animasyonu:|
+桌宠透明度#VPet saydamlığı:|
+启用数据计算#Durum değişimini aç:|
+关闭数据计算时桌宠显示的状态#Durum değişimi kapalıyken gösterilecek durum:|
+固定桌宠状态#Sabit VPet durumu:|
+长按间隔(毫秒)#Uzun basma süresi (ms):|
+计算间隔(秒)#Hesaplama aralığı (sn):|
+互动周期(秒)#Etkileşim döngüsü (sn):|
+启动窗口切换，桌宠将能自动切换窗口#VPet'in pencereler arası otomatik geçmesine izin ver:|
+自动切换窗口#Oto pencere geçişi:|
+启用桌宠智能移动#Akıllı hareketi etkinleştir:|
+智能移动时间间隔#Akıllı hareket aralığı:|
+状态#Durum:|
+存档文件#Kayıt dosyaları:|
+搜索文件#Dosya ara:|
+当前设置未保存, 是否保存#Kaydedilmemiş ayar değişiklikleri var. Kaydedilsin mi?:|
+自动保存频率(分钟)#Oto kayıt aralığı (dk):|
+清理#Temizle:|
+清理缓存的动画，声音文件#Önbellekteki animasyon ve ses dosyalarını temizle:|
+使用桌宠选项式聊天功能#Seçenekli VPet sohbetini kullan:|
+聊天接口#Sohbet API:|
+SubSettingModelType_Graphics#Grafik:|
+SubSettingModelType_System#Sistem:|
+SubSettingModelType_Interactive#Etkileşim:|
+SubSettingModelType_Customized#Özel:|
+SubSettingModelType_Diagnostic#Tanılama:|
+SubSettingModelType_Mod#MOD'lar:|
+True#Evet:|
+False#Hayır:|

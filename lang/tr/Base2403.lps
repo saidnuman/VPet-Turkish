@@ -1,0 +1,89 @@
+可加入#Katılınabilir:|
+访客表#Konuk Listesi:|
+创建#Oluştur:|
+已经有加入了一个访客表,无法再创建更多#Zaten bir Konuk Listesi'ne katıldın, yenisi oluşturulamaz.:|
+加入#Katıl:|
+加入访客表#Konuk Listesi'ne Katıl:|
+请输入访客表ID#Lütfen Konuk Listesi ID gir.:|
+收到来自{0}的访客邀请,是否加入?#{0} sana konuk daveti gönderdi, katılmak ister misin?:|
+{0}在摸{1}的头#{0}, {1} karakterinin başını okşuyor.:|
+{0}花费${3}给{1}买了{2}#{0}, ${3} harcayarak {1} için {2} aldı.:|
+{0}给{1}买了{2}#{0}, {1} için {2} aldı.:|
+摸头#Başını okşa:|
+摸身体#Gövdeyi okşa:|
+捏脸#Yanağını sık:|
+退出访客表#Listeden Çık:|
+私聊#Özel Sohbet:|
+公聊#Genel Sohbet:|
+大家#Herkes:|
+{0}的{1}#{0} / {1}:|
+{0}在捏{1}的脸#{0}, {1} karakterinin yanağını sıkıyor.:|
+{0} 悄悄地对你说: {1}#{0} sana fısıldadı: {1}:|
+{0} 对 {2} 说: {1}#{0}, {2} kişisine dedi ki: {1}:|
+{0} 对大家说: {1}#{0} herkese dedi ki: {1}:|
+和{0}悄悄说#{0} kişisine fısılda:|
+和{0}说#{0} ile konuş:|
+给更好的{0}买#{0} için hediye al:|
+{0}的访客表#{0} Konuk Listesi:|
+访客表已被房主{0}关闭#Konuk Listesi ev sahibi {0} tarafından kapatıldı:|
+确定要关闭访客表吗?#Konuk Listesi'ni kapatmak istediğine emin misin?:|
+默认存档无法删除,请使用重新开始功能重新开始游戏#Varsayılan kayıt silinemez. Yeni oyun için Yeniden Başlat işlevini kullan.:|
+当前多开已经加载,请先关闭改多开后重试#Bu çoklu kayıt zaten yüklü. Önce kapatıp tekrar dene.:|
+删除前确认#Silme Onayı:|
+是否删除当前选择({0})的多开存档?#Seçili ({0}) çoklu kayıt silinsin mi?:|
+开始工作#Çalışmaya Başla:|
+开始学习#Öğrenmeye Başla:|
+开始玩耍#Oynamaya Başla:|
+复制全文#Tümünü kopyala:|
+关闭#Kapat:|
+theme#Tema:|
+的访客表# Konuk Listesi:|
+主持人#Ev Sahibi:|
+访客表ID#Liste ID:|
+访客列表#Konuklar:|
+消息日志#Mesaj Günlüğü:|
+允许好友加入#Arkadaş katılımına izin ver:|
+选择说话对象#Konuşulacak kişiyi seç:|
+访客#Konuklar:|
+来自#Gönderen:|
+重置位置#Konum Sıfırla:|
+送客#Uğurla:|
+已成功连接到访客表#Konuk Listesi'ne bağlanıldı:|
+好友{0}已退出访客表#Arkadaşın {0} Konuk Listesi'nden ayrıldı:|
+好友{0}已加入访客表#Arkadaşın {0} Konuk Listesi'ne katıldı:|
+您以前遭遇过数据溢出, 已根据游戏时长自动添加进当前数值#Daha önce veri taşması yaşadığın için oynama sürene göre mevcut değer otomatik eklendi:|
+数据溢出恢复#Veri Taşması Kurtarma:|
+如果比较重要或需要反馈,请联系:\rB站: 虚拟桌宠模拟器 \r邮箱: service@exlb.net \rGithub: https://github.com/LorisYounger/VPet#Önemli bir durum veya geri bildirim için iletişim:\rE-posta: service@exlb.net\rGitHub: https://github.com/LorisYounger/VPet:|
+工作面板#Çalışma Paneli:|
+获得效率#Verimlilik:|
+饱腹消耗#Tokluk gid.:|
+口渴消耗#Susuzluk gid.:|
+心情消耗#Ruh Hali gid.:|
+等级限制#Seviye sınırı:|
+花费时间#Süre:|
+奖励倍率#Ödül katı:|
+倍率调整#Kat ayarı:|
+允许好友交互#Arkadaş etkileşimine izin ver:|
+详细内容信息#Ayrıntılar:|
+详细描述\reg:报错详细信息#Ayrıntılar\rÖrn: Hata ayrıntıları:|
+是否上传当前游戏存档#Mevcut oyun kaydı yüklensin mi?:|
+Alibaba PuHuiTi Regular#Alibaba PuHuiTi Regular:|
+HarmonyOS Sans#HarmonyOS Sans:|
+MiSans Regular#MiSans Regular:|
+OPPOSans R#OPPOSans R:|
+凤凰点阵体 12px#Phoenix 12px:|
+得意黑#DeYi Black:|
+原版默认#Orijinal Varsayılan:|
+混色紫#Karışık Mor:|
+当前工作数据属性超模,已自动取消#Mevcut çalışma verisi dengesiz (aşırı güçlü) olduğu için otomatik iptal edildi:|
+{0}生病了,已自动退出访客表#{0} hastalandı ve Konuk Listesi'nden otomatik ayrıldı:|
+{0}生病了,无法创建或者加入访客表#{0} hastalandığı için Konuk Listesi oluşturamaz veya katılamaz:|
+{0}花费${3}给{4}的{1}买了{2}#{0}, ${3} harcayarak {4} sahibinin {1} için {2} aldı.:|
+{0}给{3}的{1}买了{2}#{0}, {3} sahibinin {1} için {2} aldı.:|
+已将当前选择 {0} 设为默认启动存档#Seçili {0} varsayılan başlangıç kaydı yapıldı:|
+默认#Varsayılan:|
+设置当前多开存档为默认启动项#Seçili çoklu kaydı varsayılan başlangıç kaydı yap:|
+检测到游戏库中包含使命召唤,建议不要在运行COD时运行桌宠\n根据社区反馈, COD可能会误报桌宠为作弊软件#Kütüphanende Call of Duty algılandı. COD oynarken VPet'i kapatman önerilir\nTopluluk bildirimlerine göre COD, VPet'i yanlışlıkla hile sanabiliyor:|
+好的#Tamam:|
+是#Evet:|
+否#Hayır:|

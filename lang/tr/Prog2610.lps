@@ -1,0 +1,104 @@
+当前不生效#Şu an etkin değil:|
+生活状态#Yaşam Durumu:|
+增益#Güçlendirmeler:|
+减益#Zayıflatmalar:|
+特殊#Özel:|
+暂无 Buff#Buff Yok:|
+增减益：{0}#Buff/Debuff: {0}:|
+未命名效果#Adsız Etki:|
+来源：{0}#Kaynak: {0}:|
+未知来源#Bilinmeyen Kaynak:|
+适用活动：{0}#Geçerli Etkinlik: {0}:|
+体力消耗倍率#Enerji Tüketim Çarpanı:|
+物品体力收益倍率#Eşya Enerji Kazanç Çarpanı:|
+体力变化倍率#Enerji Değişim Çarpanı:|
+物品饱腹度收益倍率#Eşya Tokluk Kazanç Çarpanı:|
+饱腹度变化倍率#Tokluk Değişim Çarpanı:|
+物品口渴值收益倍率#Eşya Susuzluk Kazanç Çarpanı:|
+口渴值变化倍率#Susuzluk Değişim Çarpanı:|
+物品心情收益倍率#Eşya Ruh Hali Kazanç Çarpanı:|
+心情变化倍率#Ruh Hali Değişim Çarpanı:|
+物品健康收益倍率#Eşya Sağlık Kazanç Çarpanı:|
+健康变化倍率#Sağlık Değişim Çarpanı:|
+金钱收益倍率#Para Kazanç Çarpanı:|
+物品经验收益倍率#Eşya EXP Kazanç Çarpanı:|
+经验变化倍率#EXP Değişim Çarpanı:|
+物品好感度收益倍率#Eşya Sevgi Kazanç Çarpanı:|
+好感度变化倍率#Sevgi Değişim Çarpanı:|
+工作金钱收益倍率#Çalışma Para Kazanç Çarpanı:|
+学习经验收益倍率#Öğrenme EXP Kazanç Çarpanı:|
+娱乐经验收益倍率#Eğlence EXP Kazanç Çarpanı:|
+工作／学习／娱乐收益倍率#Çalışma/Öğrenme/Eğlence Çarpanı:|
+体力／饱腹度／口渴值上限#Maks. Enerji / Tokluk / Susuzluk:|
+心情上限#Maks. Ruh Hali:|
+全部({0})#Tümü ({0}):|
+增益({0})#Buff ({0}):|
+减益({0})#Debuff ({0}):|
+特殊({0})#Özel ({0}):|
+当前：{0}#Mevcut: {0}:|
+永久#Kalıcı:|
+{0}天{1}小时#{0} gün {1} saat:|
+{0}小时{1}分#{0} saat {1} dk:|
+{0}分{1}秒#{0} dk {1} sn:|
+{0}秒#{0} sn:|
+无活动#Etkinlik Yok:|
+所有活动#Tüm Etkinlikler:|
+空闲#Boşta:|
+娱乐#Eğlence:|
+旅行#Seyahat:|
+其他#Diğer:|
+使用物品#Eşya Kullan:|
+日程表开启期间#Program etkinken:|
+日程表开启期间的{0}#Program etkinken {0}:|
+工作中介抽成#İş ajansı komisyonu:|
+培训机构学习效率#Eğitim kurumu öğrenme verimi:|
+{0} 当前状态很好! 工作／学习／娱乐效率提升{1}%#{0} harika durumda! Çalışma/Öğrenme/Eğlence verimi %{1} arttı:|
+{0} 当前状态不佳, 工作／学习／娱乐效率降低{1}%#{0} kötü durumda! Çalışma/Öğrenme/Eğlence verimi %{1} azaldı:|
+状态效率#Durum Verimi:|
+当前状态#Mevcut Durum:|
+效果#Etki:|
+持续#Süre:|
+刷新列表#Listeyi Yenile:|
+尝试启动桌宠#VPet'i Başlatmayı Dene:|
+流式说话测试#Akışlı Konuşma Testi:|
+体力获取倍率#Enerji Kazanç Çarpanı:|
+饱腹度获取倍率#Tokluk Kazanç Çarpanı:|
+口渴值获取倍率#Susuzluk Kazanç Çarpanı:|
+心情获取倍率#Ruh Hali Kazanç Çarpanı:|
+健康获取倍率#Sağlık Kazanç Çarpanı:|
+饱腹度消耗倍率#Tokluk Tüketim Çarpanı:|
+口渴值消耗倍率#Susuzluk Tüketim Çarpanı:|
+心情消耗倍率#Ruh Hali Tüketim Çarpanı:|
+健康消耗倍率#Sağlık Tüketim Çarpanı:|
+经验获取倍率#EXP Kazanç Çarpanı:|
+好感度获取倍率#Sevgi Kazanç Çarpanı:|
+宠物名称#Evcil Hayvan Adı:|
+前往 翻译贡献#Çeviri Katkısını Aç:|
+MOD 目录不存在，可能已被删除或取消订阅。#MOD klasörü bulunamadı; silinmiş veya abonelikten çıkılmış olabilir.:|
+打开 MOD 目录失败#MOD klasörü açılamadı:|
+出售#Sat:|
+缺少前置模组#Eksik ön koşul MOD:|
+缺少必需前置模组：{0}#Gerekli ön koşul MOD eksik: {0}:|
+需要启用以下任一前置模组：{0}#Şu ön koşul MOD'lardan en az biri etkin olmalıdır: {0}:|
+模组 {0} 未加载\n{1}#{0} MOD'u yüklenmedi\n{1}:|
+食用#Ye:|
+饮用#İç:|
+服用#Al:|
+赠送#Hediye Et:|
+购买物品已放入背包#Satın alınan eşya çantaya eklendi:|
+让宠物自己吃物品栏的东西#Envanterdeki yiyecekleri kendi yesin:|
+让宠物自己使用物品栏的礼物#Envanterdeki hediyeleri kendi kullansın:|
+当宠物口渴、饥饿或不开心的时候会自己吃物品栏里的食物#Acıktığında, susadığında veya mutsuzken envanterdeki yiyecekleri kendi yer:|
+当宠物不开心的时候会自己使用物品栏里的礼物#Mutsuzken envanterdeki hediyeleri kendi kullanır:|
+出售 {0} x{1} 成功，获得 $ {2:f2}#{0} x{1} satıldı, $ {2:f2} kazanıldı:|
+al_take_autoitem#{name} çantadan {0} x {1} kullandı:|
+子分类#Alt Kategori:|
+Item_Food_Meal#Ana Yemek:|
+Item_Food_Snack#Atıştırmalık:|
+Item_Food_Drink#İçecek:|
+Item_Food_Functional#İşlevsel:|
+Item_Food_Drug#İlaç:|
+Item_Food_Gift#Hediye:|
+Item_Food_Other#Diğer:|
+更好买购买#BetterBuy'dan Al:|
+前往更好买购买物品#Eşya almak için BetterBuy'a git:|

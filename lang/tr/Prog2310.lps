@@ -1,0 +1,68 @@
+统计面板#İstatistik Paneli:|
+搜索统计#İstatistik Ara:|
+数量#Miktar:|
+详情面板#Ayrıntı Paneli:|
+购买次数#Satın Alma:|
+统计#İstatistikler:|
+0_feel#Ruh Hali 0:|
+0_f_sd#Ruh Hali ve Susuzluk aynı anda 0:|
+autogift#Otomatik hediye alım sayısı:|
+bb_food#Özel ürünlere toplam harcama:|
+0_sd_sf#Tokluk ve Susuzluk aynı anda 0:|
+0_strengthdrink#Susuzluk 0:|
+0_strengthfood#Tokluk 0:|
+100_all#Tam dolu durum sayısı:|
+ill_nomoney#Parasızken hastalanma:|
+autobuy#Otomatik satın alma sayısı:|
+bb_drink#İçecek toplam harcama:|
+bb_drug_exp#İlaç toplam EXP:|
+bb_drug#İlaç toplam harcama:|
+bb_functional#İşlevsel ürün toplam harcama:|
+bb_gift#Hediye toplam harcama:|
+bb_gift_like#Hediye toplam Sevgi:|
+bb_meal#Ana yemek toplamı:|
+bb_snack#Atıştırmalık toplamı:|
+betterbuy#BetterBuy toplam harcama:|
+buytimes#BetterBuy alım sayısı:|
+level#Seviye:|
+level_g_money#Seviye paradan büyük:|
+likability#Sevgi:|
+menu_pop#Menü açılma sayısı:|
+money#Para:|
+move_length#Hareket mesafesi (px):|
+music#Müzikle dans sayısı:|
+open_times#Oyun açılma sayısı:|
+say_exp_p#Sohbetten kazanılan EXP:|
+say_exp_d#Sohbetten kaybedilen EXP:|
+say_like_p#Sohbetten kazanılan Sevgi:|
+say_like_d#Sohbetten kaybedilen Sevgi:|
+say_money_p#Sohbetten kazanılan Para:|
+say_money_d#Sohbetten kaybedilen Para:|
+say_times#Konuşma sayısı:|
+single_profit_exp#Tek seferde kazanılan EXP:|
+single_profit_money#Tek çalışmada kazanılan Para:|
+sleep_time#Uyku süresi (sn):|
+study_time#Öğrenme süresi (sn):|
+total_time#Toplam süre (sn):|
+touch_body#Gövde okşama sayısı:|
+touch_head#Baş okşama sayısı:|
+work_time#Çalışma süresi (sn):|
+eval_active_days#Aktif gün sayısı:|
+eval_active_streak#Mevcut aktif seri (gün):|
+eval_longest_active_streak#En uzun aktif seri (gün):|
+eval_last_active_day#Son aktif tarih:|
+eval_longest_session_seconds#En uzun oturum (sn):|
+eval_recent_7_days_seconds#Son 7 günde birlikte süre (sn):|
+eval_recent_30_days_seconds#Son 30 günde birlikte süre (sn):|
+eval_work_started#Başlatılan çalışma oturumu:|
+eval_work_completed#Tamamlanan çalışma oturumu:|
+eval_work_completion_rate#Çalışma tamamlama oranı (0-1):|
+eval_work_total_money#Toplam çalışma kazancı:|
+eval_study_started#Başlatılan öğrenme oturumu:|
+eval_study_completed#Tamamlanan öğrenme oturumu:|
+eval_study_completion_rate#Öğrenme tamamlama oranı (0-1):|
+eval_study_total_exp#Toplam öğrenme EXP'si:|
+eval_day#Günlük birlikte süre (sn):|
+eval_month#Aylık birlikte süre (sn):|
+eval_work_project#Çalışma projesi sayısı:|
+eval_study_project#Öğrenme projesi sayısı:|

@@ -1,0 +1,107 @@
+MOD移动设计错误#MOD hareket tasarım hatası:|
+当前动画移动设计错误: 已到达边界 左侧\n动画名称: {0}\n距离: {1}#Animasyon hareket hatası: Sol sınıra ulaşıldı\nAnimasyon adı: {0}\nMesafe: {1}:|
+当前动画移动设计错误: 已到达边界 右侧\n动画名称: {0}\n距离: {1}#Animasyon hareket hatası: Sağ sınıra ulaşıldı\nAnimasyon adı: {0}\nMesafe: {1}:|
+当前动画移动设计错误: 已到达边界 上侧\n动画名称: {0}\n距离: {1}#Animasyon hareket hatası: Üst sınıra ulaşıldı\nAnimasyon adı: {0}\nMesafe: {1}:|
+当前动画移动设计错误: 已到达边界 下侧\n动画名称: {0}\n距离: {1}#Animasyon hareket hatası: Alt sınıra ulaşıldı\nAnimasyon adı: {0}\nMesafe: {1}:|
+取消#İptal:|
+{0}花费${3}{4}的给{1}买了{2}#{0}, ${3}{4} harcayarak {1} için {2} aldı:|
+抽成#Komisyon:|
+请选择# Seçiniz :|
+套餐#Paket:|
+工作时间过长#Çalışma süresi çok uzun:|
+工作时间过长,请添加更多的休息时间#Çalışma süresi çok uzun, lütfen daha fazla dinlenme ekle:|
+暂无签署套餐#İmzalanmış paket yok:|
+效率#Verimlilik:|
+签署失败#İmzalama başarısız:|
+套餐已激活#Paket etkinleştirildi:|
+工作套餐已激活,是否替换?#Çalışma paketi zaten etkin, değiştirilsin mi?:|
+学习套餐已激活,是否替换?#Öğrenme paketi zaten etkin, değiştirilsin mi?:|
+签署成功#Başarıyla imzalandı:|
+套餐 {0} 签署成功#{0} paketi başarıyla imzalandı:|
+套餐未激活#Paket etkin değil:|
+工作套餐未激活,请前往日程表签署工作中介套餐#Çalışma paketi etkin değil. Lütfen Program'dan bir İş Ajansı paketi imzala:|
+工作套餐等级不足({0}/{1}),\n请选择更低等级要求/倍率的工作或前往日程表签署新的工作中介套餐#Çalışma paketi seviyesi yetersiz ({0}/{1}).\nDaha düşük seviye/katlı bir iş seç veya Program'dan yeni İş Ajansı paketi imzala:|
+套餐等级不足#Yetersiz paket seviyesi:|
+学习套餐未激活,请前往日程表签署培训机构套餐#Öğrenme paketi etkin değil. Lütfen Program'dan bir Eğitim Kurumu paketi imzala:|
+学习套餐等级不足({0}/{1}),\n请选择更低等级要求/倍率的学习或前往日程表签署新的培训机构套餐#Öğrenme paketi seviyesi yetersiz ({0}/{1}).\nDaha düşük seviye/katlı bir ders seç veya Program'dan yeni Eğitim Kurumu paketi imzala:|
+等级不足#Yetersiz seviye:|
+等级不足15级,无法使用日程表#Seviye 15'in altında olduğu için Program kullanılamıyor:|
+已启用#Etkin:|
+已禁用#Devre dışı:|
+已损坏#Bozuk:|
+未知, 可能是{0}#Bilinmiyor, muhtemelen {0}:|
+模组载入错误\n路径:{0}\n异常:{1}#MOD yükleme hatası\nYol: {0}\nHata: {1}:|
+确定清空吗#Temizlemek istediğine emin misin?:|
+未在路径\n{0}\n中找到模组#Şu yolda MOD bulunamadı:\n{0}\n:|
+当前设置未保存 确定要保存吗#Ayarlar kaydedilmedi, kaydetmek ister misin?:|
+确定全部重置吗#Tümünü sıfırlamak istediğine emin misin?:|
+确定全部保存吗#Tümünü kaydetmek istediğine emin misin?:|
+确定重置设置吗\n名称: {0}\n路径: {1}#Ayarlar sıfırlansın mı?\nAd: {0}\nYol: {1}:|
+设置载入失败, 是否强制载入并重置\n[是]: 载入并重置\t[否]: 取消载入\n名称: {0}\n路径: {1}\n异常: {2}#Ayar yüklenemedi. Zorla yüklenip sıfırlansın mı?\n[Evet]: Yükle ve sıfırla\t[Hayır]: İptal et\nAd: {0}\nYol: {1}\nHata: {2}:|
+载入设置出错#Ayar yükleme hatası:|
+日程表#Program:|
+添加至日程表#Programa Ekle:|
+机构签署#Kurum Sözleşmesi:|
+工作中介#İş Ajansı:|
+培训机构#Eğitim Kurumu:|
+当前套餐#Mevcut Paket:|
+选择等级#Seviye Seç:|
+可用等级#Uygun Seviyeler:|
+持续时间#Süre:|
+天#gün:|
+办理费用#İşlem Ücreti:|
+签署#İmzala:|
+剩余时间#Kalan Süre:|
+截止日期#Bitiş Tarihi:|
+日程安排#Günlük Program:|
+添加休息#Mola Ekle:|
+合计#Toplam:|
+工作时间#Çalışma Süresi:|
+休息时间#Dinlenme Süresi:|
+停止日程#Programı Durdur:|
+开始日程#Programı Başlat:|
+日程表将在15级开放#Program Sv.15'te açılır:|
+大佬套餐#Usta Paketi:|
+基础套餐#Temel Paket:|
+补习班#Dershane:|
+琪露诺的算术教室#Cirno'nun Aritmetik Sınıfı:|
+休息#Dinlen:|
+当前日程进度#Program İlerlemesi:|
+上移#Yukarı:|
+下移#Aşağı:|
+学习内容#Öğrenme içeriği:|
+玩耍内容#Oyun içeriği:|
+萌新套餐#Çaylak Paketi:|
+实习#Staj:|
+交学费#Ücretli Eğitim:|
+桌宠会员专属#VPet Üyelerine Özel:|
+入职体验#Başlangıç Deneyimi:|
+从入门到入土#Girişten Mezara:|
+老兵夏令营#Emektar Yaz Kampı:|
+速成班#Hızlandırılmış Kurs:|
+暑假班#Yaz Okulu:|
+体验课#Deneme Dersi:|
+基础套餐，给你们看标准的，反正也没人用。#Standart olsun diye koyduğumuz temel paket; zaten kimse kullanmıyor.:|
+要求低，萌新很友好，但是抽成多了，欺负新来的。#Şartları kolay, yenilere dost; ama komisyonu biraz acımasız.:|
+哇，等级好高！是大佬！#Vay canına, seviye çok yüksek! Gerçek bir ustasın!:|
+记得实习证明叫单位盖章#Staj belgesini kuruma mühürletmeyi unutma:|
+上学交学费，工作也交学费#Okulda da harç öde, işte de harç öde:|
+《虚拟桌宠模拟器》会员专享权益，多达11项功能，首次开通连续包月只要4块.#"VPet-Simulator" üyeliğine özel 11 ayrıcalık, ilk ay sadece 4 lira.:|
+无要求体验一天，还是老板赚钱#Şartsız şurtsuz bir gün dene, yine patron kazanıyor:|
+非常普通的补习班，数据也很普通，让你怀疑怎么会出现在这里。#Öyle sıradan bir dershane ki verileri bile sıradan; burada ne işi var diye düşündürür.:|
+报名就送《从入门到跑路》，《从入门到放弃》。#Kayıt olana "Başlangıçtan Vazgeçişe" ve "Başlangıçtan Kaçışa" hediye.:|
+报名就送老兵烧烤5块代金券#Kayıt olana Emektar Mangal'dan 5 liralık kupon hediye:|
+当你打了个喷嚏，老师已经开始讲下一本书了。#Sen bir hapşırana kadar hoca bir sonraki kitaba geçmiş oluyor.:|
+如果暑假就是用来补课的那不如取消算了。#Yaz tatili etütle geçecekse hiç olmasın daha iyi.:|
+帅哥，美女，游泳健身了解一下。#Yüzme ve fitness salonumuza göz atmak ister misiniz?:|
+效率低很正常，你能听懂50%已经是⑨级别了。#Verimin düşük olması normal, %50'sini anlıyorsan zaten ⑨ seviyesindesin.:|
+开始活动#Etkinliği Başlat:|
+您没有足够金钱来购买 {0}\n您需要 {1:f2} 金钱来购买\n您当前 {2:f2} 拥有金钱#{0} almak için yeterli paran yok\nGereken tutar: {1:f2}\nMevcut paran: {2:f2}:|
+当前食物/物品属性超模,是否继续使用?\n使用超模食物可能会导致游戏发生不可预料的错误\n使用超模食物不影响大部分成就解锁\n本物品推荐价格为{0:f0}#Bu yiyecek/eşya aşırı dengesiz özelliklere sahip, yine de kullanılsın mı?\nDengesiz eşyalar oyunda beklenmedik hatalara yol açabilir\nÇoğu başarım kilidini etkilemez\nBu eşya için önerilen fiyat: {0:f0}:|
+数据修复#Veri Onarımı:|
+校准玩家游玩时间数据\r为失去超模计算(Hash检查)小标玩家重新获得小标#Oynama süresi verisini kalibre et\rHash doğrulama rozetini kaybedenler için rozeti geri kazandırır:|
+获取玩家游戏时间失败,请检查网络连接或稍后再试#Oynama süresi alınamadı, internet bağlantını kontrol et veya sonra tekrar dene:|
+陪伴时长已更新#Eşlik süresi güncellendi:|
+修复成功#Onarım başarılı:|
+当前游戏时间已经大于Steam服务器记录时间,无需修复#Mevcut oyun süren Steam sunucusundakinden zaten büyük, onarım gerekmiyor:|
+数据修复成功#Veri onarımı başarılı:|
