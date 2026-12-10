@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" alt="VPet-Simulator Turkish Translation" width="220" /></p>
+
 # VPet-Simulator Turkish Translation (tr)
 
 Community Turkish (`tr`) localization mod for **[VPet-Simulator](https://github.com/LorisYounger/VPet)**.
