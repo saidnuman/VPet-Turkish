@@ -4,12 +4,16 @@ Community Turkish (`tr`) localization mod for **[VPet-Simulator](https://github.
 
 **[VPet-Simulator](https://github.com/LorisYounger/VPet)** için topluluk tarafından hazırlanan Türkçe (`tr`) yerelleştirme modu.
 
+| | | | | |
+| :---: | :---: | :---: | :---: | :---: |
+| ![1.1](Image/1.1.gif) | ![2.1](Image/2.1.gif) | ![3.1](Image/3.1.gif) | ![4.1](Image/4.1.gif) | ![5.1](Image/5.1.gif) |
+
 ## Screenshots / Ekran Görüntüleri
 
 | | |
 | :---: | :---: |
-| ![Screenshot 1](1.png) | ![Screenshot 2](2.jpg) |
-| ![Screenshot 3](3.png) | ![Screenshot 4](4.png) |
+| ![Screenshot 1](Image/1.png) | ![Screenshot 2](Image/2.jpg) |
+| ![Screenshot 3](Image/3.png) | ![Screenshot 4](Image/4.png) |
 
 ---
 
